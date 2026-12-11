@@ -54,5 +54,5 @@ flowchart TD
 | Botão | Ação |
 | --- | --- |
 | **Jogar** | Leva o jogador para a fase em que ele parou |
-| **Configurações** | Abre as abas de Vídeo, Controles e Acessibilidade |
+| **Configurações** | Abre as abas de Vídeo, Áudio, Controles e Acessibilidade |
 | **Sair** | Fecha o jogo |
