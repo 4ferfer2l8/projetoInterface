@@ -44,10 +44,11 @@ flowchart TD
     B --> E[Fase atual do jogador]
 
     C --> F[Vídeo]
-    C --> G[Controles]
-    C --> H[Acessibilidade]
+    C --> G[Áudio]
+    C --> H[Controles]
+    C --> I[Acessibilidade]
 
-    D --> I[Fecha o jogo]
+    D --> J[Fecha o jogo]
 ```
 
 | Botão | Ação |
