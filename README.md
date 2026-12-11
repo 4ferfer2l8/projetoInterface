@@ -1,28 +1,57 @@
 # Projeto Interface II
 
-## Gênero 
-Arcade casual de travessia (lane-crossing).
+> **Bigodes** é um gato de rua magrinho e faminto. Para sobreviver no bairro, ele atravessa ruas, rios e telhados recolhendo ração e enfrentando gatos territoriais.
+
+---
+
+## Ficha técnica
+
+| Item | Definição |
+| --- | --- |
+| **Nome** | Não definido |
+| **Gênero** | Arcade casual de travessia (*lane-crossing*) |
+| **Plataforma** | PC (Steam) |
+| **Público-alvo** | Jogadores casuais a partir de 10 anos, que gostam de partidas curtas |
+| **Idiomas** | Português e inglês |
+
+---
 
 ## Estilo de arte
-2D flat.
 
-## Plataforma 
-PC (Steam).
-
-## Público-alvo
-Jogadores casuais a partir de 10 anos, que gostam de partidas curtas.
-
-## Acessibilidade
-Avisos visuais, perigos identificados pela forma e animação.
-
-## Idiomas
-Português e inglês.
-
-## Resumo
-Bigodes é um gato de rua magrinho e faminto. Para sobreviver no bairro, ele atravessa ruas, rios e telhados recolhendo ração e enfrentando gatos territoriais.
-
-## Nome
-Não definido.
+2D *flat*.
 
 ## Paleta de cores
-Cenário em tons calmos e os elementos importantes em tons mais fortes.
+
+Cenário em tons calmos e elementos importantes em tons mais fortes.
+
+## Acessibilidade
+
+- Avisos visuais.
+- Perigos identificados pela forma e pela animação.
+
+---
+
+## Fluxo de telas
+
+### Tela inicial
+
+```mermaid
+flowchart TD
+    A[Tela inicial] --> B[Jogar]
+    A --> C[Configurações]
+    A --> D[Sair]
+
+    B --> E[Fase atual do jogador]
+
+    C --> F[Vídeo]
+    C --> G[Controles]
+    C --> H[Acessibilidade]
+
+    D --> I[Fecha o jogo]
+```
+
+| Botão | Ação |
+| --- | --- |
+| **Jogar** | Leva o jogador para a fase em que ele parou |
+| **Configurações** | Abre as abas de Vídeo, Controles e Acessibilidade |
+| **Sair** | Fecha o jogo |
